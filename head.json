@@ -1,0 +1,722 @@
+[
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 1,
+    "ms": 0.5950361633300781
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 1,
+    "ms": 0.1123635196685791
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 2,
+    "ms": 0.112291841506958
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 2,
+    "ms": 0.5948518371582031
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 3,
+    "ms": 0.5950566482543945
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 3,
+    "ms": 0.11084768295288086
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 4,
+    "ms": 0.1110531234741211
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 4,
+    "ms": 0.5951180648803711
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 5,
+    "ms": 0.5951692962646484
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 5,
+    "ms": 0.11009023666381836
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 6,
+    "ms": 0.11002880096435547
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 6,
+    "ms": 0.594964485168457
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 7,
+    "ms": 0.5950976181030273
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 7,
+    "ms": 0.11185152053833008
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 8,
+    "ms": 0.11134976387023926
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 8,
+    "ms": 0.5949440002441406
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 9,
+    "ms": 0.5949337768554688
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 9,
+    "ms": 0.11109375953674316
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 10,
+    "ms": 0.11207679748535156
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 10,
+    "ms": 0.5949232101440429
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 11,
+    "ms": 0.5954048156738281
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 11,
+    "ms": 0.11289664268493653
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 12,
+    "ms": 0.11327487945556641
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 12,
+    "ms": 0.594964485168457
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 13,
+    "ms": 0.5949744033813477
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 13,
+    "ms": 0.11160575866699218
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 14,
+    "ms": 0.11095040321350097
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 14,
+    "ms": 0.5950054550170898
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 15,
+    "ms": 0.594964485168457
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 15,
+    "ms": 0.11111424446105957
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 16,
+    "ms": 0.11061247825622558
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 16,
+    "ms": 0.5949740982055665
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 17,
+    "ms": 0.594964485168457
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 17,
+    "ms": 0.11094016075134278
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 18,
+    "ms": 0.11097087860107421
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 18,
+    "ms": 0.5950255966186524
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 19,
+    "ms": 0.5949030303955078
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 19,
+    "ms": 0.10762271881103516
+  },
+  {
+    "batch": 1,
+    "model": "optimized",
+    "trial": 20,
+    "ms": 0.10997759819030761
+  },
+  {
+    "batch": 1,
+    "model": "original",
+    "trial": 20,
+    "ms": 0.5948723220825195
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 1,
+    "ms": 0.6210662460327149
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 1,
+    "ms": 0.09920512199401856
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 2,
+    "ms": 0.10179519653320312
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 2,
+    "ms": 0.6206156921386718
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 3,
+    "ms": 0.6207385635375977
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 3,
+    "ms": 0.1084006404876709
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 4,
+    "ms": 0.10708992004394531
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 4,
+    "ms": 0.620769271850586
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 5,
+    "ms": 0.620769271850586
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 5,
+    "ms": 0.10468352317810059
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 6,
+    "ms": 0.10545151710510253
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 6,
+    "ms": 0.6206464004516602
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 7,
+    "ms": 0.6207382583618164
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 7,
+    "ms": 0.10052607536315918
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 8,
+    "ms": 0.09967616081237793
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 8,
+    "ms": 0.6207283020019532
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 9,
+    "ms": 0.620943374633789
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 9,
+    "ms": 0.10152959823608398
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 10,
+    "ms": 0.1022054386138916
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 10,
+    "ms": 0.6205747222900391
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 11,
+    "ms": 0.6208307266235351
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 11,
+    "ms": 0.1000755214691162
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 12,
+    "ms": 0.10200063705444336
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 12,
+    "ms": 0.6208409500122071
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 13,
+    "ms": 0.6208307266235351
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 13,
+    "ms": 0.10165247917175294
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 14,
+    "ms": 0.1041919994354248
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 14,
+    "ms": 0.6205644989013672
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 15,
+    "ms": 0.6209228897094726
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 15,
+    "ms": 0.10239999771118163
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 16,
+    "ms": 0.10315775871276855
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 16,
+    "ms": 0.6206464004516602
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 17,
+    "ms": 0.6211379241943359
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 17,
+    "ms": 0.10176511764526368
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 18,
+    "ms": 0.10440704345703125
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 18,
+    "ms": 0.6207078552246094
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 19,
+    "ms": 0.6207180786132812
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 19,
+    "ms": 0.10153984069824219
+  },
+  {
+    "batch": 4,
+    "model": "optimized",
+    "trial": 20,
+    "ms": 0.104335355758667
+  },
+  {
+    "batch": 4,
+    "model": "original",
+    "trial": 20,
+    "ms": 0.6206259155273437
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 1,
+    "ms": 0.63425537109375
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 1,
+    "ms": 0.10299263954162598
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 2,
+    "ms": 0.10607616424560547
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 2,
+    "ms": 0.6341324615478515
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 3,
+    "ms": 0.634224624633789
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 3,
+    "ms": 0.10287103652954102
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 4,
+    "ms": 0.10488832473754883
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 4,
+    "ms": 0.6339686584472656
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 5,
+    "ms": 0.6341830444335937
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 5,
+    "ms": 0.10353664398193359
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 6,
+    "ms": 0.1033625602722168
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 6,
+    "ms": 0.6339686584472656
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 7,
+    "ms": 0.634183692932129
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 7,
+    "ms": 0.10238944053649902
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 8,
+    "ms": 0.10357760429382325
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 8,
+    "ms": 0.6339171218872071
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 9,
+    "ms": 0.6342144012451172
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 9,
+    "ms": 0.1034547233581543
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 10,
+    "ms": 0.10576895713806152
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 10,
+    "ms": 0.6340812683105469
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 11,
+    "ms": 0.6341939163208008
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 11,
+    "ms": 0.13314047813415528
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 12,
+    "ms": 0.11710463523864746
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 12,
+    "ms": 0.6342041778564453
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 13,
+    "ms": 0.6355046463012696
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 13,
+    "ms": 0.10787839889526367
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 14,
+    "ms": 0.10560511589050293
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 14,
+    "ms": 0.6342451095581054
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 15,
+    "ms": 0.63425537109375
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 15,
+    "ms": 0.10508288383483887
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 16,
+    "ms": 0.10501119613647461
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 16,
+    "ms": 0.6339379119873046
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 17,
+    "ms": 0.6342348861694336
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 17,
+    "ms": 0.10491904258728027
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 18,
+    "ms": 0.10502143859863282
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 18,
+    "ms": 0.6339993667602539
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 19,
+    "ms": 0.634183692932129
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 19,
+    "ms": 0.10025983810424804
+  },
+  {
+    "batch": 8,
+    "model": "optimized",
+    "trial": 20,
+    "ms": 0.10476544380187988
+  },
+  {
+    "batch": 8,
+    "model": "original",
+    "trial": 20,
+    "ms": 0.634071044921875
+  }
+]
